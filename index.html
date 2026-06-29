@@ -63,6 +63,12 @@
   /* footer */
   footer{padding:40px 0 60px;color:var(--mut);font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   footer a{color:var(--txt2);text-decoration:none}footer a:hover{color:var(--txt)}
+  /* product shots */
+  .figwrap{padding:54px 0;border-bottom:1px solid var(--line)}
+  .shot{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:8px}
+  .cap{margin-top:14px;font-size:13px;color:var(--txt2);font-family:var(--mono);max-width:70ch}
+  .cap b{color:var(--txt);font-weight:600}
+  .figtag{margin-bottom:20px}
   @media(max-width:680px){.steps,.band{grid-template-columns:1fr}h1{max-width:100%}}
 </style>
 </head>
@@ -91,6 +97,56 @@
     <div class="micro">Metering is free and open source. The savings report is the paid part. No spam.</div>
     <div class="ok-msg" id="ok">✓ You're on the list. We'll be in touch about a savings report.</div>
   </header>
+
+  <section class="figwrap">
+    <div class="upper figtag">The meter · live demo fleet</div>
+    <svg class="shot" viewBox="0 0 1000 600" role="img" aria-label="Vestal fleet telemetry dashboard: fleet spend $17.79, output 124.7 tokens per second, 87% recoverable waste, report_writer dominating spend">
+      <rect x="0.5" y="0.5" width="999" height="599" rx="8" fill="#0B0D10" stroke="#1B1E22"/>
+      <text x="24" y="30" fill="#ECEEF1" font-size="16" font-weight="600" letter-spacing="3" font-family="ui-monospace,Menlo,monospace">VESTAL</text>
+      <text x="120" y="29" fill="#565C64" font-size="11" letter-spacing="2" font-family="ui-monospace,Menlo,monospace">AGENT FLEET TELEMETRY</text>
+      <circle cx="688" cy="25" r="4" fill="#C9605A"/>
+      <text x="702" y="29" fill="#C9605A" font-size="11" letter-spacing="1.2" font-family="ui-monospace,Menlo,monospace">87% RECOVERABLE WASTE</text>
+      <text x="976" y="29" fill="#3C424A" font-size="11" text-anchor="end" font-family="ui-monospace,Menlo,monospace">T+ 04:12:09</text>
+      <line x1="0" y1="46" x2="1000" y2="46" stroke="#1B1E22"/>
+      <g font-family="ui-monospace,Menlo,monospace">
+        <line x1="166.7" y1="46" x2="166.7" y2="120" stroke="#141619"/>
+        <line x1="333.3" y1="46" x2="333.3" y2="120" stroke="#141619"/>
+        <line x1="500" y1="46" x2="500" y2="120" stroke="#141619"/>
+        <line x1="666.7" y1="46" x2="666.7" y2="120" stroke="#141619"/>
+        <line x1="833.3" y1="46" x2="833.3" y2="120" stroke="#141619"/>
+        <text x="20" y="74" fill="#565C64" font-size="10" letter-spacing="1.2">FLEET SPEND</text><text x="20" y="103" fill="#ECEEF1" font-size="23">$17.79</text>
+        <text x="186" y="74" fill="#565C64" font-size="10" letter-spacing="1.2">MODEL CALLS</text><text x="186" y="103" fill="#ECEEF1" font-size="23">158</text>
+        <text x="353" y="74" fill="#565C64" font-size="10" letter-spacing="1.2">TOKENS</text><text x="353" y="103" fill="#ECEEF1" font-size="23">1.83M</text>
+        <text x="520" y="74" fill="#565C64" font-size="10" letter-spacing="1.2">OUTPUT TOK/S</text><text x="520" y="103" fill="#ECEEF1" font-size="23">124.7</text>
+        <text x="686" y="74" fill="#565C64" font-size="10" letter-spacing="1.2">CONTROL ACTIONS</text><text x="686" y="103" fill="#ECEEF1" font-size="23">0</text>
+        <text x="853" y="74" fill="#565C64" font-size="10" letter-spacing="1.2">RECOVERABLE</text><text x="853" y="103" fill="#C9605A" font-size="23">87%</text>
+      </g>
+      <line x1="0" y1="120" x2="1000" y2="120" stroke="#1B1E22"/>
+      <line x1="400" y1="120" x2="400" y2="600" stroke="#1B1E22"/>
+      <g font-family="ui-monospace,Menlo,monospace" font-size="13">
+        <text x="24" y="146" fill="#565C64" font-size="10" letter-spacing="1.2">CHANNELS · SPEND</text>
+        <text x="24" y="172" fill="#ECEEF1">report_writer</text><text x="376" y="172" fill="#9AA0A8" text-anchor="end">$15.803</text><rect x="24" y="180" width="352" height="3" fill="#E2E5E9"/>
+        <text x="24" y="202" fill="#9AA0A8">code_reviewer</text><text x="376" y="202" fill="#9AA0A8" text-anchor="end">$1.320</text><rect x="24" y="210" width="29" height="3" fill="#34383E"/>
+        <text x="24" y="232" fill="#9AA0A8">research_lead</text><text x="376" y="232" fill="#9AA0A8" text-anchor="end">$0.386</text><rect x="24" y="240" width="9" height="3" fill="#34383E"/>
+        <text x="24" y="262" fill="#9AA0A8">doc_assistant</text><text x="376" y="262" fill="#9AA0A8" text-anchor="end">$0.190</text><rect x="24" y="270" width="6" height="3" fill="#34383E"/>
+        <text x="24" y="292" fill="#9AA0A8">web_scraper</text><text x="376" y="292" fill="#9AA0A8" text-anchor="end">$0.050</text><rect x="24" y="300" width="6" height="3" fill="#34383E"/>
+        <text x="24" y="322" fill="#9AA0A8">weekly_summary</text><text x="376" y="322" fill="#9AA0A8" text-anchor="end">$0.023</text><rect x="24" y="330" width="6" height="3" fill="#34383E"/>
+        <text x="24" y="352" fill="#9AA0A8">ticket_triage</text><text x="376" y="352" fill="#9AA0A8" text-anchor="end">$0.013</text><rect x="24" y="360" width="6" height="3" fill="#34383E"/>
+      </g>
+      <g font-family="ui-monospace,Menlo,monospace">
+        <text x="424" y="146" fill="#565C64" font-size="10" letter-spacing="1.2">FLEET $ / CALL</text>
+        <line x1="424" y1="180" x2="976" y2="180" stroke="#141619"/><line x1="424" y1="220" x2="976" y2="220" stroke="#141619"/><line x1="424" y1="260" x2="976" y2="260" stroke="#141619"/>
+        <path d="M424 246 L470 238 L516 250 L562 214 L608 240 L654 184 L700 244 L746 250 L792 152 L838 246 L884 252 L930 240 L976 248" fill="none" stroke="#C9CDD3" stroke-width="1.5"/>
+        <path d="M424 246 L470 238 L516 250 L562 214 L608 240 L654 184 L700 244 L746 250 L792 152 L838 246 L884 252 L930 240 L976 248 L976 276 L424 276 Z" fill="#FFFFFF" opacity="0.04"/>
+        <circle cx="792" cy="152" r="4" fill="#C9605A"/><text x="802" y="150" fill="#C9605A" font-size="9">PEAK</text>
+        <text x="424" y="312" fill="#565C64" font-size="10" letter-spacing="1.2">OFF-NOMINAL EVENT LOG</text>
+        <text x="424" y="338" fill="#3C424A" font-size="11">FORWARD</text><text x="520" y="338" fill="#9AA0A8" font-size="11">REDUNDANT_READ</text><text x="668" y="338" fill="#565C64" font-size="11">report_writer · claude-opus-4-8</text>
+        <text x="424" y="362" fill="#3C424A" font-size="11">FORWARD</text><text x="520" y="362" fill="#9AA0A8" font-size="11">REDUNDANT_READ</text><text x="668" y="362" fill="#565C64" font-size="11">report_writer · claude-opus-4-8</text>
+        <text x="424" y="386" fill="#3C424A" font-size="11">FORWARD</text><text x="520" y="386" fill="#9AA0A8" font-size="11">REDUNDANT_READ</text><text x="668" y="386" fill="#565C64" font-size="11">code_reviewer · claude-opus-4-8</text>
+      </g>
+    </svg>
+    <p class="cap">The fleet view. <b>report_writer is 89% of spend</b> ($15.80 of $17.79) at just <b>43 tok/s</b> — high cost, low velocity. That's the first workload the report flags to codify.</p>
+  </section>
 
   <section>
     <h2>An agent is a brilliant new hire with amnesia.</h2>
@@ -123,6 +179,45 @@
           breaks — so the system heals instead of silently doing the wrong thing.</p>
       </div>
     </div>
+  </section>
+
+  <section class="figwrap">
+    <div class="upper figtag">The drill-down · one run, fully traced</div>
+    <svg class="shot" viewBox="0 0 1000 510" role="img" aria-label="Vestal observation tree for research_lead: a planning span fanning out to a web-research sub-agent, with tokens, cost and throughput rolled up the tree">
+      <rect x="0.5" y="0.5" width="999" height="509" rx="8" fill="#0B0D10" stroke="#1B1E22"/>
+      <rect x="24" y="14" width="84" height="22" fill="none" stroke="#2A2F35"/>
+      <text x="66" y="29" fill="#9AA0A8" font-size="11" text-anchor="middle" letter-spacing="1" font-family="ui-monospace,Menlo,monospace">← FLEET</text>
+      <text x="126" y="30" fill="#ECEEF1" font-size="15" letter-spacing="1" font-family="ui-monospace,Menlo,monospace">CHANNEL · research_lead</text>
+      <line x1="0" y1="50" x2="1000" y2="50" stroke="#1B1E22"/>
+      <g font-family="ui-monospace,Menlo,monospace" font-size="12">
+        <text x="24" y="78" fill="#565C64">RUNS <tspan fill="#ECEEF1">1</tspan></text>
+        <text x="140" y="78" fill="#565C64">AVG CALLS/RUN <tspan fill="#ECEEF1">9.0</tspan></text>
+        <text x="372" y="78" fill="#565C64">PEAK CTX <tspan fill="#ECEEF1">9,800</tspan></text>
+        <text x="560" y="78" fill="#565C64">THROUGHPUT <tspan fill="#ECEEF1">92 tok/s</tspan></text>
+        <text x="800" y="78" fill="#565C64">SPEND <tspan fill="#ECEEF1">$0.386</tspan></text>
+      </g>
+      <line x1="0" y1="98" x2="1000" y2="98" stroke="#1B1E22"/>
+      <text x="24" y="124" fill="#565C64" font-size="10" letter-spacing="1.2" font-family="ui-monospace,Menlo,monospace">OBSERVATION TREE · SUBTREE ROLL-UP</text>
+      <g font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#565C64" letter-spacing="1">
+        <text x="24" y="152">OBSERVATION</text><text x="300" y="152">LABEL</text>
+        <text x="724" y="152" text-anchor="end">Σ TOKENS</text><text x="858" y="152" text-anchor="end">Σ COST</text><text x="972" y="152" text-anchor="end">TOK/S</text>
+      </g>
+      <line x1="0" y1="162" x2="1000" y2="162" stroke="#141619"/>
+      <rect x="0" y="166" width="1000" height="30" fill="#0F1216"/>
+      <g font-family="ui-monospace,Menlo,monospace" font-size="13">
+        <text x="24" y="186" fill="#9AA0A8">▸ span</text><text x="300" y="186" fill="#ECEEF1">plan:q3-report</text><text x="724" y="186" fill="#ECEEF1" text-anchor="end">49,878</text><text x="858" y="186" fill="#9AA0A8" text-anchor="end">$0.386</text><text x="972" y="186" fill="#9AA0A8" text-anchor="end">92</text>
+        <text x="50" y="220" fill="#C9CDD3">· generation</text><text x="300" y="220" fill="#9AA0A8">decompose</text><text x="724" y="220" fill="#ECEEF1" text-anchor="end">8,840</text><text x="858" y="220" fill="#9AA0A8" text-anchor="end">$0.171</text><text x="972" y="220" fill="#9AA0A8" text-anchor="end">43</text>
+        <text x="50" y="254" fill="#9AA0A8">▸ span</text><text x="300" y="254" fill="#9AA0A8">agent:web_research</text><text x="724" y="254" fill="#ECEEF1" text-anchor="end">22,618</text><text x="858" y="254" fill="#9AA0A8" text-anchor="end">$0.003</text><text x="972" y="254" fill="#9AA0A8" text-anchor="end">160</text>
+        <text x="76" y="288" fill="#C9CDD3">· generation</text><text x="300" y="288" fill="#9AA0A8">read_file:source0.html</text><text x="724" y="288" fill="#ECEEF1" text-anchor="end">6,661</text><text x="858" y="288" fill="#9AA0A8" text-anchor="end">$0.001</text><text x="972" y="288" fill="#9AA0A8" text-anchor="end">158</text>
+        <text x="76" y="322" fill="#C9CDD3">· generation</text><text x="300" y="322" fill="#9AA0A8">read_file:source1.html</text><text x="724" y="322" fill="#ECEEF1" text-anchor="end">9,092</text><text x="858" y="322" fill="#9AA0A8" text-anchor="end">$0.001</text><text x="972" y="322" fill="#9AA0A8" text-anchor="end">147</text>
+        <text x="76" y="356" fill="#C9CDD3">· generation</text><text x="300" y="356" fill="#9AA0A8">read_file:source2.html</text><text x="724" y="356" fill="#ECEEF1" text-anchor="end">3,344</text><text x="858" y="356" fill="#9AA0A8" text-anchor="end">$0.001</text><text x="972" y="356" fill="#9AA0A8" text-anchor="end">155</text>
+        <text x="76" y="390" fill="#C9CDD3">· generation</text><text x="300" y="390" fill="#9AA0A8">read_file:source3.html</text><text x="724" y="390" fill="#ECEEF1" text-anchor="end">3,521</text><text x="858" y="390" fill="#9AA0A8" text-anchor="end">$0.001</text><text x="972" y="390" fill="#9AA0A8" text-anchor="end">170</text>
+        <text x="50" y="424" fill="#C9CDD3">· generation</text><text x="300" y="424" fill="#9AA0A8">draft:section</text><text x="724" y="424" fill="#ECEEF1" text-anchor="end">7,900</text><text x="858" y="424" fill="#9AA0A8" text-anchor="end">$0.011</text><text x="972" y="424" fill="#9AA0A8" text-anchor="end">123</text>
+        <text x="50" y="458" fill="#C9CDD3">· generation</text><text x="300" y="458" fill="#9AA0A8">synthesize</text><text x="724" y="458" fill="#ECEEF1" text-anchor="end">10,520</text><text x="858" y="458" fill="#9AA0A8" text-anchor="end">$0.201</text><text x="972" y="458" fill="#9AA0A8" text-anchor="end">43</text>
+      </g>
+      <line x1="0" y1="200" x2="1000" y2="200" stroke="#141619"/><line x1="0" y1="234" x2="1000" y2="234" stroke="#141619"/><line x1="0" y1="268" x2="1000" y2="268" stroke="#141619"/><line x1="0" y1="302" x2="1000" y2="302" stroke="#141619"/><line x1="0" y1="336" x2="1000" y2="336" stroke="#141619"/><line x1="0" y1="370" x2="1000" y2="370" stroke="#141619"/><line x1="0" y1="404" x2="1000" y2="404" stroke="#141619"/><line x1="0" y1="438" x2="1000" y2="438" stroke="#141619"/>
+    </svg>
+    <p class="cap">One run, fully traced: a planning <b>span</b> fans out to a web-research sub-agent, and every generation's tokens, cost, and throughput <b>roll up the tree</b>. <b>Hashes, never your content.</b></p>
   </section>
 
   <section>
