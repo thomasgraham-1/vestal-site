@@ -253,19 +253,25 @@
 </div>
 
 <script>
-  // Point this at your waitlist capture (Formspree/Tally form endpoint, or your own).
-  // Leave null to run in demo mode (logs locally, shows the success state).
-  const WAITLIST_ENDPOINT = null;
+  const WAITLIST_ENDPOINT = "https://formspree.io/f/xbdagarr";
   async function wlSubmit(e){
     e.preventDefault();
-    const email = (e.target.querySelector('input[type=email]')||{}).value;
+    const form = e.target;
+    const email = (form.querySelector('input[type=email]')||{}).value;
     if(!email) return false;
-    if(WAITLIST_ENDPOINT){
-      try{ await fetch(WAITLIST_ENDPOINT,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email})}); }
-      catch(_){}
-    } else { console.log('[waitlist demo] captured:', email); }
-    document.querySelectorAll('.ok-msg').forEach(o=>o.style.display='block');
-    e.target.querySelectorAll('input').forEach(i=>i.value='');
+    const btn = form.querySelector('button'), label = btn && btn.textContent;
+    if(btn){ btn.disabled = true; btn.textContent = 'Sending…'; }
+    try{
+      const r = await fetch(WAITLIST_ENDPOINT, {method:'POST',
+        headers:{'Content-Type':'application/json','Accept':'application/json'},
+        body: JSON.stringify({email, _source: location.pathname + location.search})});
+      if(!r.ok) throw new Error('submit failed');
+      document.querySelectorAll('.ok-msg').forEach(o=>o.style.display='block');
+      form.querySelectorAll('input').forEach(i=>i.value='');
+      if(btn){ btn.textContent = '✓ Added'; }
+    }catch(_){
+      if(btn){ btn.disabled = false; btn.textContent = "Couldn't send — try again"; }
+    }
     return false;
   }
 </script>
